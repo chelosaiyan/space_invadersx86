@@ -1,0 +1,17 @@
+SPACE INVADERS TASM 
+Marcelo Aguilar Badilla
+
+
+Instrucciones para jugar al juego "Space Invaders" en DOSBox mediante TASM:
+-Abrir DOSBox
+-Escribir: mount c c:\"ruta carpeta"
+-Escribir: spaceinvaders.exe
+
+IMPORTANTE: SUBIR CICLOS DEL DOSBox con Ctrl+F12 hasta 60.000 - 80.000
+
+-Controles del Juego:
+Flechas izquierda y derecha para mover nave.
+Espacio para disparar.
+Esc para salir del juego.
+
+A disfrutar!:)
